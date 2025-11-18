@@ -12,9 +12,6 @@
 ##  Agregar usuario al grupo docker
 `sudo usermod -aG docker $USER`
 
-##  Instalar Docker Compose
-`sudo apt install docker-compose -y`
-
 ##  Verificar instalación
 `docker --version`
 
