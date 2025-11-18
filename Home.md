@@ -1,25 +1,3 @@
 ## Arquitectura del proyecto
 
-GitHub Repository
-
-       ↓
-   Docker Host (Ubuntu/Linux)
-
-       ↓
-
-   ┌─────────────────────┐
-
-   │  Docker Compose     │
-
-   └─────────────────────┘
-
-       ↓           ↓
-
-   Container 1   I   Container 2
-
-   SonarQube     I   Jenkins
-
-   (Seguridad)   I   (Calidad)
-
-   Puerto 9000   I   Puerto 8080
-
+<img width="380" height="480" alt="Diseño sin título" src="https://github.com/user-attachments/assets/3a902865-cd07-414e-b1f1-b50a11f83a07" />
