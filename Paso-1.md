@@ -2,6 +2,8 @@
 ## 1.1 Actualizar el sistema Ubuntu/Linux
 `sudo apt update && sudo apt upgrade -y`
 ## 1.2 Instalar Docker y Docker Compose
+## Instalar curl
+`sudo apt install curl`
 ## Instalar Docker
 `curl -fsSL https://get.docker.com -o get-docker.sh`
 
