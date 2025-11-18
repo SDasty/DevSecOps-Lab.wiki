@@ -1,5 +1,7 @@
 ## Arquitectura del proyecto
+
 GitHub Repository
+
        ↓
    Docker Host (Ubuntu/Linux)
        ↓
