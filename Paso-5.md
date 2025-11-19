@@ -32,7 +32,7 @@ wget https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scann
 unzip sonar-scanner-cli-4.8.0.2856-linux.zip
 
 # Mover a directorio apropiado
-sudo mv sonar-scanner-4.8.0.2856-linux /opt/sonar-scanner
+sudo mv sonar-scanner-cli-4.8.0.2856-linux /opt/sonar-scanner
 
 # Agregar al PATH
 echo 'export PATH=$PATH:/opt/sonar-scanner/bin' >> ~/.bashrc
