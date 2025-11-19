@@ -37,3 +37,11 @@ sudo mv sonar-scanner-4.8.0.2856-linux /opt/sonar-scanner
 # Agregar al PATH
 echo 'export PATH=$PATH:/opt/sonar-scanner/bin' >> ~/.bashrc
 source ~/.bashrc
+
+## 5.5 Ejecutar análisis de SonarQube
+# Desde el directorio del proyecto
+sonar-scanner \
+  -Dsonar.projectKey=devsecops-project \
+  -Dsonar.sources=app/src \
+  -Dsonar.host.url=http://localhost:9000 \
+  -Dsonar.login=TU_TOKEN_AQUI
